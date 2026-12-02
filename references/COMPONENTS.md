@@ -16,20 +16,23 @@ Inspect `components.json`, the package manifest, lockfile and existing component
 
 Pick by need. Start at shadcn/ui and only reach further when it doesn't solve the behaviour.
 
-| Need | Source | What it is | Notes |
+| Need | Source | Licence | Notes |
 |---|---|---|---|
-| Everyday primitives | [shadcn/ui](https://ui.shadcn.com/) | Buttons, forms, menus, dialogs, tabs, tables | Default first stop. Respect configured style, aliases, icon library. |
-| Primitives with motion | [Kobra](https://kobra.systems/) | 120+ shadcn/ui-compatible components with motion and accessibility | Drop-in upgrade when a shadcn primitive needs crafted motion. Free + Pro. |
-| Primitives + rich blocks | [Arc UI](https://uiarc.dev/) | 259 animated components, 133 blocks; shadcn CLI or MCP | Core set free; advanced charts and blocks are Pro. |
-| Dashboards | [BoardUI](https://www.boardui.com/) | React design system for dashboards: 105 components, 19 charts, tokens, Figma kit | React 19, Tailwind v4, React Aria, TanStack Table. Free + Pro. It's a whole system: use it as the base or not at all, don't mix piecemeal into another system. |
-| Charts | [Evil Charts](https://evilcharts.com/) | Animated chart components on Recharts / ECharts, styled for shadcn/ui | Copy-paste source, open on GitHub. Re-token colours to the brief. |
-| AI / agent UI | [affectUI](https://www.affectui.com/) | Components for agent runs, tool calls, approvals, chat | 75 free, rest Pro. |
-| Micro-interactions | [beUI](https://beui.dev/) | Crafted animated components | Use its MCP tools if available; otherwise its shadcn registry. Read the docs and every delivered file, including helpers. |
-| Micro-interactions | [Bencho](https://bencho.dev/) | Interactive components (drag, swipe, sliders, counters), UI sounds, MCP | Free + Pro. Sounds off by default; never autoplay. |
-| Transitions | [Transitions.dev](https://transitions.dev/) | 48+ UI transitions in React or HTML/CSS, plus a motion skill | Also works for non-React stacks via HTML/CSS. Free + Pro. |
-| Signature moment | [Rare UI](https://rareui.com/) | Expressive, unusual animated components | At most one per page unless the brief says otherwise. |
+| Everyday primitives | [shadcn/ui](https://ui.shadcn.com/) | MIT | Default first stop. Respect configured style, aliases, icon library. |
+| More primitives | [coss ui](https://coss.com/ui) | MIT | Formerly Origin UI. Use when shadcn/ui lacks a variant. |
+| Primitives with motion | [Animate UI](https://animate-ui.com/) | MIT + Commons Clause | Animated takes on shadcn-style primitives. |
+| Micro-interactions | [Motion Primitives](https://motion-primitives.com/) | MIT | Small, composable motion pieces (text effects, morphs, transitions). |
+| Dashboards | [Tremor](https://www.tremor.so/) | Apache-2.0 | Dashboard and chart components; [blocks and templates](https://blocks.tremor.so/) are free too. |
+| Charts | [Evil Charts](https://evilcharts.com/) | MIT | Animated charts on Recharts / ECharts, styled for shadcn/ui. Re-token colours to the brief. |
+| AI / agent UI | [AI Elements](https://elements.ai-sdk.dev/) | Apache-2.0 | Chat, messages, tool calls, reasoning, sources. Built for the Vercel AI SDK. |
+| Page / view transitions | [View Transitions API](https://developer.mozilla.org/en-US/docs/Web/API/View_Transition_API) | Native | No library needed; works in any stack. Feature-detect and fall back to an instant change. |
+| Signature moment | [Rare UI](https://rareui.com/) | MIT + Commons Clause + attribution | At most one per page. Keep the required attribution. |
 
-**Pro tiers:** most of these sell paid components. Use a Pro component only if the user confirms they own it. Otherwise pick a free one or build it.
+## Free sources only (hard rule)
+
+Never install, copy from, or recommend a component source that sells anything: no Pro tier, paid blocks, paid templates, or "lifetime" plans, even if the component you want is in the free part. Before adding a new source, check its site and licence; if it has any paid offering, find a free alternative instead. Excluded for this reason: beUI, Kobra, Arc UI, BoardUI, affectUI, Bencho, Transitions.dev, React Bits, Magic UI, Aceternity UI.
+
+Commons Clause licences are fine for using a component in a project; they only forbid reselling the library itself.
 
 **Don't stack libraries.** One page should draw from as few sources as possible. Every added library is another default look to re-skin and another dependency set to maintain.
 
@@ -50,7 +53,7 @@ Then:
 4. Match the codebase's naming, file placement and import aliases.
 5. Use shared variants and sizes, not one-off styles per instance.
 
-Don't add a dependency for an effect a few lines of CSS can do. Check licences and keep required notices. Never copy paid or proprietary source.
+Don't add a dependency for an effect a few lines of CSS can do. Check licences and keep required notices. Never copy paid or proprietary source, and never use a source with any paid offering (see above).
 
 ## COMPONENT-MAP.md entry
 

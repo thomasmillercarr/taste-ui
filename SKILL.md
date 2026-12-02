@@ -1,6 +1,6 @@
 ---
 name: taste-ui
-description: Use when building, redesigning or visually improving a web page, site or UI component where visual quality matters and no established design system already dictates the look. Researches three fresh visual references (Fonts In Use, Are.na, SiteInspire), writes a one-page style brief, then sources component behaviour from shadcn/ui and specialist React libraries (dashboards, charts, motion, agent UI) and re-skins it to that brief. Not for backend work, copy-only edits, or projects whose brand system is already fixed (follow that system instead).
+description: Use when building, redesigning or visually improving a web page, site or UI component where visual quality matters and no established design system already dictates the look. Researches three fresh visual references (Fonts In Use, Are.na, SiteInspire), writes a one-page style brief, then sources component behaviour from shadcn/ui and free, open-source specialist React libraries (dashboards, charts, motion, agent UI) and re-skins it to that brief. Not for backend work, copy-only edits, or projects whose brand system is already fixed (follow that system instead).
 ---
 
 # Tasteful Interface Design
@@ -54,7 +54,8 @@ Create or update `design/STYLE.md` from `references/STYLE-TEMPLATE.md`. About on
 Follow `references/COMPONENTS.md`. In short:
 
 - Reuse what the project already has first.
-- **React + Tailwind:** start with shadcn/ui. Reach for a specialist only when it fits the need: Kobra or Arc UI (primitives with motion), BoardUI (dashboards), Evil Charts (charts), affectUI (agent/AI UI), beUI or Bencho (micro-interactions), Transitions.dev (transitions), Rare UI (one signature moment). Use as few libraries as possible. Pro components only if the user owns them. Verify current slugs and commands before running them; don't trust remembered ones.
+- **Free sources only.** Never use a library whose site sells anything (Pro tiers, paid blocks or templates), even its free parts. Check before adding any source not listed in `COMPONENTS.md`.
+- **React + Tailwind:** start with shadcn/ui. Reach for a specialist only when it fits the need: coss ui (more primitives), Animate UI (primitives with motion), Motion Primitives (micro-interactions), Tremor (dashboards), Evil Charts (charts), AI Elements (agent/AI UI), Rare UI (one signature moment). Page transitions: the native View Transitions API. Use as few libraries as possible. Verify current slugs and commands before running them; don't trust remembered ones.
 - **Any other stack** (Vue, Svelte, plain HTML, single-file artifacts): treat those libraries as a behaviour spec only (states, keyboard, ARIA). Build with native elements or the stack's own primitives.
 - Read every installed file. Swap hard-coded colour/type/radius/shadow/spacing for brief tokens; keep keyboard, focus and screen-reader behaviour; delete demo content and unneeded motion.
 - Log third-party source in `design/COMPONENT-MAP.md` (component, source + slug, files, deps, licence, changes).
