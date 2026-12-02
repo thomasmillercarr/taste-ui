@@ -1,6 +1,6 @@
 # taste-ui
 
-A Claude Code skill for building frontend interfaces with taste: it researches three real visual references (Fonts In Use, Are.na, SiteInspire), writes a one-page style brief, then sources component behaviour from shadcn/ui, beUI or Rare UI and re-skins it to that brief.
+A Claude Code skill for building frontend interfaces with taste: it researches three real visual references (Fonts In Use, Are.na, SiteInspire), writes a one-page style brief, then sources component behaviour from shadcn/ui and specialist libraries (Kobra, Arc UI, BoardUI, Evil Charts, affectUI, beUI, Bencho, Transitions.dev, Rare UI) and re-skins it to that brief.
 
 **Source the behaviour; author the visual language.**
 
