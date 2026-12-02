@@ -3,10 +3,10 @@
 ## Directories (visual direction only, not component code)
 
 - **Fonts In Use** — https://fontsinuse.com/ — type in context, pairing, editorial hierarchy, identity systems.
-- **Are.na** — https://www.are.na/ — channels and collections: art direction, composition, image-making.
+- **Hoverstat.es** — https://www.hoverstat.es/ — alternative and experimental web design: art direction, unusual layout, interaction.
 - **SiteInspire** — https://www.siteinspire.com/ — live sites: page composition, navigation, interaction.
 
-Use only these three unless the user authorises others.
+Use only these three unless the user authorises others. All three are free to browse; never use or follow links to reference sites with any paid tier (e.g. Are.na, Mobbin, Minimal Gallery), including sponsored links shown on these directories.
 
 ## Search brief
 
@@ -16,7 +16,7 @@ From the request and project, write one line each: product category, audience, b
 
 1. **Real browser first** (built-in browser pane, Claude in Chrome, or chrome-devtools). These sites render with JavaScript and some block plain fetches. Use each site's own search, tags or categories.
 2. **Plain fetch** of item pages, if no browser is available.
-3. **Domain-restricted web search** (`site:fontsinuse.com courier identity`, `site:are.na logistics`, `site:siteinspire.com booking`) to find item URLs, then open them with 1 or 2.
+3. **Domain-restricted web search** (`site:fontsinuse.com courier identity`, `site:hoverstat.es editorial`, `site:siteinspire.com booking`) to find item URLs, then open them with 1 or 2.
 4. If a directory still fails, note it as "discovered but inaccessible" or skip it. Never fabricate.
 
 <!-- Maintainer: once you've confirmed each site's search URL pattern, add it here, e.g. "Fonts In Use search: <pattern>". Leave unconfirmed patterns out. -->
@@ -39,7 +39,7 @@ Shortlist 5–8. Score each on:
 - **Distinct** — teaches something the other two don't.
 - **Practical** — the principle works within this stack, content and accessibility constraints.
 
-Pick exactly three. Prefer item/project URLs over homepages, tag pages or search URLs. On Are.na, linking a specific channel is fine; describe it as a channel. Don't reuse earlier picks out of habit; re-select only if fresh research still ranks them top three.
+Pick exactly three. Prefer item/project URLs over homepages, tag pages or search URLs. Don't reuse earlier picks out of habit; re-select only if fresh research still ranks them top three.
 
 ## Translate, don't imitate
 

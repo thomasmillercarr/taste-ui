@@ -1,6 +1,6 @@
 ---
 name: taste-ui
-description: Use when building, redesigning or visually improving a web page, site or UI component where visual quality matters and no established design system already dictates the look. Researches three fresh visual references (Fonts In Use, Are.na, SiteInspire), writes a one-page style brief, then sources component behaviour from shadcn/ui and free, open-source specialist React libraries (dashboards, charts, motion, agent UI) and re-skins it to that brief. Not for backend work, copy-only edits, or projects whose brand system is already fixed (follow that system instead).
+description: Use when building, redesigning or visually improving a web page, site or UI component where visual quality matters and no established design system already dictates the look. Researches three fresh visual references (Fonts In Use, SiteInspire, Hoverstat.es), writes a one-page style brief, then sources component behaviour from shadcn/ui and free, open-source specialist React libraries (dashboards, charts, motion, agent UI) and re-skins it to that brief. Not for backend work, copy-only edits, or projects whose brand system is already fixed (follow that system instead).
 ---
 
 # Tasteful Interface Design
@@ -29,7 +29,7 @@ Establish purpose, audience, the one primary action, information hierarchy, what
 
 Follow `references/RESEARCH.md`. In short:
 
-- Search **Fonts In Use, Are.na and SiteInspire** with terms specific to this product's problem (e.g. "courier tracking", "editorial archive"), not "modern website".
+- Search **Fonts In Use, SiteInspire and Hoverstat.es** with terms specific to this product's problem (e.g. "courier tracking", "editorial archive"), not "modern website".
 - Shortlist 5–8 candidates, open each item page, and pick **exactly three** that each teach a different, transferable lesson. Relevance beats directory balance.
 - Never invent a title, creator, URL or visual property. Be exact about inspection depth.
 - If a directory is unreachable after the fallbacks, use fewer verified references and say so. Never pad.

@@ -7,7 +7,7 @@
 
 ## 1. [Title]
 - **Creator:** [verified name, or "not stated"]
-- **Directory · URL:** [Fonts In Use / Are.na / SiteInspire] · [exact item URL]
+- **Directory · URL:** [Fonts In Use / SiteInspire / Hoverstat.es] · [exact item URL]
 - **Inspection:** [Visually inspected / Page content inspected / Discovered but inaccessible]
 - **Why:** [project-specific reason]
 - **Take:** [transferable principle]

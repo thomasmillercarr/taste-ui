@@ -1,6 +1,6 @@
 # taste-ui
 
-A Claude Code skill for building frontend interfaces with taste: it researches three real visual references (Fonts In Use, Are.na, SiteInspire), writes a one-page style brief, then sources component behaviour from shadcn/ui and free, open-source specialist libraries (coss ui, Animate UI, Motion Primitives, Tremor, Evil Charts, AI Elements, Rare UI) and re-skins it to that brief. Sources with any paid tier are excluded.
+A Claude Code skill for building frontend interfaces with taste: it researches three real visual references (Fonts In Use, SiteInspire, Hoverstat.es), writes a one-page style brief, then sources component behaviour from shadcn/ui and free, open-source specialist libraries (coss ui, Animate UI, Motion Primitives, Tremor, Evil Charts, AI Elements, Rare UI) and re-skins it to that brief. Sources with any paid tier are excluded.
 
 **Source the behaviour; author the visual language.**
 
