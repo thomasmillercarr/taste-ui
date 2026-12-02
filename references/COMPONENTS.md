@@ -22,8 +22,10 @@ Pick by need. Start at shadcn/ui and only reach further when it doesn't solve th
 | More primitives | [coss ui](https://coss.com/ui) | MIT | Formerly Origin UI. Use when shadcn/ui lacks a variant. |
 | Primitives with motion | [Animate UI](https://animate-ui.com/) | MIT + Commons Clause | Animated takes on shadcn-style primitives. |
 | Micro-interactions | [Motion Primitives](https://motion-primitives.com/) | MIT | Small, composable motion pieces (text effects, morphs, transitions). |
+| Animated components + blocks | [Componentry](https://componentry.dev/) | MIT | Animated React components and blocks; shadcn registry (`@componentry/<name>`) or MCP. |
 | Dashboards | [Tremor](https://www.tremor.so/) | Apache-2.0 | Dashboard and chart components; [blocks and templates](https://blocks.tremor.so/) are free too. |
 | Charts | [Evil Charts](https://evilcharts.com/) | MIT | Animated charts on Recharts / ECharts, styled for shadcn/ui. Re-token colours to the brief. |
+| Charts | [Bklit UI](https://bklit.com/docs/components) | MIT | 200+ charts (incl. candlestick, sankey, choropleth, live lines), theming guide, free [Studio](https://bklit.com/studio) editor for tuning a chart before copying it. React Native in beta. |
 | AI / agent UI | [AI Elements](https://elements.ai-sdk.dev/) | Apache-2.0 | Chat, messages, tool calls, reasoning, sources. Built for the Vercel AI SDK. |
 | Page / view transitions | [View Transitions API](https://developer.mozilla.org/en-US/docs/Web/API/View_Transition_API) | Native | No library needed; works in any stack. Feature-detect and fall back to an instant change. |
 | Signature moment | [Rare UI](https://rareui.com/) | MIT + Commons Clause + attribution | At most one per page. Keep the required attribution. |
